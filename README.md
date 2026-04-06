@@ -7,7 +7,7 @@ TECHNOLOGY STACK:
 ▪ Frontend: React or Angular for user interface.
 
 • Database Management:
-▪ NoSQL: MongoDB for unstructured data; Elasticsearch for fast search capabilities.
+▪ NoSQL: MongoDB
 
 • AI and ML Libraries:
 ▪ Core: TensorFlow for model development.

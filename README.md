@@ -3,21 +3,20 @@ The purpose of "Third Eye Forensic Sketching – A New Era in Crime Investigatio
 of known criminals for potential matches. If a match is not found, the "Third Eye Forensic Sketching" app will automatically add the newly created sketch to the database, enhancing future search capabilities and continuously improving the system’s ability to assist in identifying criminals. This ensures the database grows over time, becoming more comprehensive and effective for crime investigations.
 
 TECHNOLOGY STACK:
-▪ Backend: Django or Flask (Python); Node.js (JavaScript) as an alternative.
+▪ Backend: Flask (Python); Node.js
 ▪ Frontend: React or Angular for user interface.
 
 • Database Management:
-▪ Relational: PostgreSQL or MySQL.
 ▪ NoSQL: MongoDB for unstructured data; Elasticsearch for fast search capabilities.
 
 • AI and ML Libraries:
-▪ Core: TensorFlow or PyTorch for model development.
+▪ Core: TensorFlow for model development.
 
 • Programming Languages: Python for AI and backend; JavaScript for front-end and backend
 (Node.js).
 
 CONTRIBUTORS:
 
-Ashna Kazi,
-Juveriya Khan,
+Ashna Kazi
+Juveriya Khan
 Fawwaz Shaikh

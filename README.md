@@ -111,6 +111,6 @@ Start the frontend and backend components according to the project's configurati
 
 ```
 ###👥 Contributors
-Ashna Kazi
-Juveriya Khan
-Fawwaz Shaikh
+- **Ashna Kazi**
+- **Juveriya Khan**
+- **Fawwaz Shaikh**

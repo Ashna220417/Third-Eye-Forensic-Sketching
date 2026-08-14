@@ -104,15 +104,12 @@ The system is designed to assist investigators in narrowing down potential match
 ```bash
 git clone https://github.com/AshnaKazii/Third-Eye-Forensic-Sketching.git
 cd Third-Eye-Forensic-Sketching
-
 Install Dependencies
-
 Install the required dependencies for the frontend and backend according to the project configuration.
-
 Run the Application
-
 Start the frontend and backend components according to the project's configuration.
 
+```
 ###👥 Contributors
 Ashna Kazi
 Juveriya Khan
